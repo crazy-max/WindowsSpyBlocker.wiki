@@ -1,9 +1,13 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
+- [No Internet access on my network card](#no-internet-access-on-my-network-card)
+- [Couldn't connect to the update service](#couldnt-connect-to-the-update-service)
+
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### No Internet access on my network card ?
+### No Internet access on my network card
 
 ![](img/faq/no-internet-access-20160526.png)
 
@@ -14,3 +18,13 @@ Windows check a Microsoft site for connectivity, using the Network Connectivity 
 
 If you want to implement your own NCSI, [check this link](http://blog.superuser.com/2011/05/16/windows-7-network-awareness/).<br />
 More info : https://technet.microsoft.com/en-us/library/cc766017%28WS.10%29.aspx
+
+### Couldn't connect to the update service
+
+![](img/faq/could-not-connect-update-service-20160526.png)
+> We couldn't connect to the update service. We'll try again later, or you can check now. If it still doesn't work, make sure you're connected to the Internet.
+
+If you've got this message when you want to process a Windows Update, there's maybe a problem with some hosts and/or firewall rules that need to be updated :
+* First remove all WindowsSpyBlocker firewall rules (with .bat script) and check again. If it works [post an issue](https://github.com/crazy-max/WindowsSpyBlocker/issues/new).
+* Otherwise remove WindowsSpyBlocker hosts and check again. If it works [post an issue](https://github.com/crazy-max/WindowsSpyBlocker/issues/new).
+* Otherwise there is a problem with your ISP !
