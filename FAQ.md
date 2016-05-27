@@ -4,6 +4,7 @@
 
 - [No Internet access on my network card](#no-internet-access-on-my-network-card)
 - [Couldn't connect to the update service](#couldnt-connect-to-the-update-service)
+- [What is NCSI ?](#what-is-ncsi-)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -31,7 +32,7 @@ If you've got this message when you want to process a Windows Update, there's ma
 
 ### What is NCSI ?
 
-The NCSI is used within the Network Awareness API and shows the Internet connectivity with the Network Connection Status Icon in the system tray. This mechanism can be configured by registry keys of the “Network Location Awareness” service.
+The NCSI is used within the Network Awareness API and shows the Internet connectivity with the Network Connection Status Icon in the system tray. This mechanism can be configured by registry keys of the ï¿½Network Location Awarenessï¿½ service.
 The internet connectivity is determined by four steps :
 
 ![](img/faq/ncsi-graph-20160527.png)
