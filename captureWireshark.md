@@ -16,6 +16,15 @@ To capture / log traffic with this application, you will have to select the corr
 
 The click on your adapter to start the capture.
 
+Or you can use a batch script :
+
+```
+@ECHO OFF
+
+"C:\Program Files\Wireshark\dumpcap.exe" -i 1 -f "not arp and port not 53 and not icmp and not icmp6 and not broadcast" -w "C:\tmp\cap.pcapng"
+```
+> Where `-i 1` is the number of your adapter (here Ethernet)
+
 ## Parse
 
 To parse the capture, you can use the Statistics menu.

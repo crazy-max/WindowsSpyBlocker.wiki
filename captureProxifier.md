@@ -13,6 +13,13 @@ To capture / log traffic with this application, you will have to enable verbose 
 ![](img/tools/proxifier/proxifier-file-log-20160529.png)
 > Log > File Log > Verbose and Traffic
 
+Then you have to allow capture of services and applications run by other users :
+
+![](img/tools/proxifier/proxifier-menu-services-20160603.png)
+
+![](img/tools/proxifier/proxifier-services-20160603.png)
+> Profile > Advanced > Services and Other Users...
+
 The log will be available by default in `C:\Users\<username>\Proxifier\Log.txt`<br />
 Logs will look like :
 
