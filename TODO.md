@@ -1,0 +1,4 @@
+- [ ] create a desktop app
+- [ ] resolve service name from svchost.exe PID
+- [ ] reproduce steps on virtual machine to invoke spy IPs (native apps, win update, explorer, etc...)
+- [ ] manage geoloc
