@@ -5,7 +5,11 @@ Welcome to the wiki!
 * [[FAQ]]
 * [[TODO]]
 
-### [[Capture traffic]]
+### Rules
+
+* [[Firewall|firewallRules]]
+
+### Capture traffic
 
 * [[Wireshark|captureWireshark]]
 * [[Sysmon|captureSysmon]]
