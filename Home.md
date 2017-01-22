@@ -5,7 +5,7 @@ Welcome to the wiki!
 * [[FAQ]]
 * [[TODO]]
 
-### Capture traffic
+### [[Capture traffic]]
 
 * [[Wireshark|captureWireshark]]
 * [[Sysmon|captureSysmon]]
