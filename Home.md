@@ -5,10 +5,6 @@ Welcome to the wiki!
 * [[FAQ]]
 * [[TODO]]
 
-### Rules
-
-* [[Firewall|firewallRules]]
-
 ### Capture traffic
 
 * [[Wireshark|captureWireshark]]
