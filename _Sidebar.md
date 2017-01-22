@@ -3,10 +3,6 @@
 * [[FAQ]]
 * [[TODO]]
 
-#### Rules
-
-* [[Firewall|firewallRules]]
-
 #### Capture traffic
 
 * [[Wireshark|captureWireshark]]
