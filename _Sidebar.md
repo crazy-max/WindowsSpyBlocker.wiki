@@ -1,6 +1,7 @@
 #### [[Home]]
 
 * [[FAQ]]
+* [[Telemetry]]
 
 #### [[Capture traffic]]
 
