@@ -1,0 +1,49 @@
+# Wireshark
+
+## About
+
+**Wireshark** is the well known network protocol analyzer.
+
+* https://www.wireshark.org/
+
+## Capture
+
+### Via GUI
+
+To capture / log traffic with this application, you will have to select the correct adapter and enter a filter :
+
+![](img/tools/wireshark/wireshark-welcome-20160529.png)
+> Filter: `not arp and port not 53 and not icmp and not icmp6 and not broadcast`<br />
+> Adapter: Ethernet
+
+Then click on your adapter to start the capture. When the capture is done, do not forget to save your capture as **pcapng** format.<br />
+
+### Via command line
+
+```
+@ECHO OFF
+
+"C:\Program Files\Wireshark\dumpcap.exe" -i 1 -f "not arp and port not 53 and not icmp and not icmp6 and not broadcast" -w "C:\tmp\cap.pcapng"
+```
+> Where `-i 1` is the number of your adapter (here Ethernet)
+
+## Parsing
+
+WindowsSpyBlocker can be used to parse events and generate CSV files.<br />
+The portable version of Wireshark to parse events is available through the WindowsSpyBlocker executable (see `libs.conf`).<br />
+Before executing the script, do not forget to edit the `app.conf` file.
+
+* **sysmon**
+  * **pcapngPath**: Path to your capture file pcapng.
+* **exclude**
+  * **ips**: exclude IPs addresses from parsing. Ranges are allowed and in most cases you have to exclude your local network.
+  * **hosts**: exclude domains from parsing. Wildcard are allowed and in most cases you have to exclude your local network.
+  * **orgs**: exclude by whois organization from parsing. Wildcard are allowed and in most cases you have to exclude your ISP.
+
+Then launch `WindowsSpyBlocker.exe` and select `Dev > Wireshark > Extract log` :
+
+![](img/tools/wireshark/wireshark-parsing-20170515.png)
+
+CSV file will be generated in `logs/` folder :
+
+* `wireshark-hosts-count.csv`

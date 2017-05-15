@@ -1,10 +1,19 @@
-#### [[Home]]
+### General
+
+#### Main
+
+* [[Firewall]]
+* [[NCSI]]
+
+#### Dev
+
+* [[QEMU|devQemu]]
+* [[Proxifier|devProxifier]]
+* [[Sysmon|devSysmon]]
+* [[Wireshark|devWireshark]]
+
+### Misc
 
 * [[FAQ]]
-* [[Telemetry]]
-
-#### [[Capture traffic]]
-
-* [[Wireshark|captureWireshark]]
-* [[Sysmon|captureSysmon]]
-* [[Proxifier|captureProxifier]]
+* [[Telemetry info]]
+* [[Hosts]]

@@ -1,10 +1,16 @@
-# Capture with Proxifier
+# Proxifier
 
 ## About
 
 **Proxifier** is an advanced proxy client.
 
 * https://www.proxifier.com/
+
+## Apply WindowsSpyBlocker Rules
+
+Copy the content of the proxifier files in `data/proxifier` in a blocked rule :
+
+![](img/tools/proxifier/proxifier-apply-20160516.png)
 
 ## Capture
 
@@ -48,36 +54,22 @@ Logs will look like :
 
 ## Parsing
 
-The script `scripts/proxifier/proxifier.bat` can be used to parse logs and generate CSV files.<br />
-Before executing the script, do not forget to edit `proxifier.conf` :
+WindowsSpyBlocker can be used to parse logs and generate CSV files.<br />
+Before executing the script, do not forget to edit the `app.conf` file.
 
-```
-{
-    "logPath": "C:/Users/<username>/Documents/Proxifier/Log.txt",
-    "exclude": {
-        "ips": [
-            "127.0.0.1",
-            "10.0.0.1",
-            "192.168.0.0-192.168.0.255"
-        ],
-        "hosts": [
-            "MyComputer",
-            "localhost",
-            "*.local"
-        ]
-    }
-}
-```
+* **proxifier**
+  * **logPath**: Path to Proxifier log file (replace `<username>`).
+* **exclude**
+  * **ips**: exclude IPs addresses from parsing. Ranges are allowed and in most cases you have to exclude your local network.
+  * **hosts**: exclude domains from parsing. Wildcard are allowed and in most cases you have to exclude your local network.
+  * **orgs**: exclude by whois organization from parsing. Wildcard are allowed and in most cases you have to exclude your ISP.
 
-* **logPath**: Path to Proxifier log file (replace `<username>`).
-* **exclude ips**: exclude IPs addresses from parsing. Ranges are allowed and in most cases you have to exclude your local network.
-* **exclude hosts**: exclude hosts / domains from parsing. Wildcard are allowed and in most cases you have to exclude your local network.
+Then launch `WindowsSpyBlocker.exe` and select `Dev > Proxifier > Extract log` :
 
-Then execute the script :
+![](img/tools/proxifier/proxifier-menu-20170515.png)
 
-![](img/tools/proxifier/proxifier-menu-20160602.png)
+CSV files will be generated in `logs/` folder :
 
-CSV will be generated in `logs/` folder :
 * `proxifier-all.csv`
 * `proxifier-hosts-count.csv`
 * `proxifier-unique.csv`
