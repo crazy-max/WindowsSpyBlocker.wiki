@@ -21,5 +21,5 @@ Several applications are used by WindowsSpyBlocker. You can used them to generat
 ## Misc
 
 * [[FAQ]]
-* [[Telemetry info]]
+* [[Telemetry]]
 * [[Hosts]]

@@ -15,5 +15,5 @@
 ### Misc
 
 * [[FAQ]]
-* [[Telemetry info]]
+* [[Telemetry]]
 * [[Hosts]]
