@@ -8,7 +8,7 @@
 
 ## Capture
 
-This application is available through the WindowsSpyBlocker executable (see `libs.conf`).<br />
+This application is available through the WindowsSpyBlocker executable (see [sysmon.go](https://github.com/crazy-max/WindowsSpyBlocker/blob/master/app/cmds/dev/sysmon/sysmon.go#L60-L74) for more info).<br />
 To install Sysmon, execute `WindowsSpyBlocker.exe` and choose the `Install` option in `Dev > Sysmon`.
 
 ![](img/tools/sysmon/sysmon-install-20170515.png)

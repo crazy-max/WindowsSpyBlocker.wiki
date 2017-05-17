@@ -30,10 +30,10 @@ Then click on your adapter to start the capture. When the capture is done, do no
 ## Parsing
 
 WindowsSpyBlocker can be used to parse events and generate CSV files.<br />
-The portable version of Wireshark to parse events is available through the WindowsSpyBlocker executable (see `libs.conf`).<br />
+A lite version of Wireshark to parse events is used through the WindowsSpyBlocker executable (see [wireshark.go](https://github.com/crazy-max/WindowsSpyBlocker/blob/master/app/cmds/dev/wireshark/wireshark.go#L45-L51) for more info).<br />
 Before executing the script, do not forget to edit the `app.conf` file.
 
-* **sysmon**
+* **wireshark**
   * **pcapngPath**: Path to your capture file pcapng.
 * **exclude**
   * **ips**: exclude IPs addresses from parsing. Ranges are allowed and in most cases you have to exclude your local network.
