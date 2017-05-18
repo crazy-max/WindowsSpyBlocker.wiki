@@ -8,7 +8,26 @@
 
 ## Capture
 
-### Via GUI
+### Via WindowsSpyBlocker
+
+WindowsSpyBlocker can be used to capture traffic on your network interface.<br />
+A lite version of Wireshark is used through the WindowsSpyBlocker executable (see [wireshark.go](https://github.com/crazy-max/WindowsSpyBlocker/blob/master/app/cmds/dev/wireshark/wireshark.go#L63-L75) for more info).<br />
+Before executing the script, do not forget to edit the `app.conf` file.
+
+* **wireshark**
+  * **capture**
+    * **interface**: idx of interface used by Wireshark
+    * **filter**: packet filter in libpcap filter syntax
+
+The idx of the interface can be found be launching `WindowsSpyBlocker.exe` and select `Dev > Wireshark > Print list of network interfaces` :
+
+![](img/tools/wireshark/wireshark-interfaces-20170518.png)
+
+Then go to `Dev > Wireshark > Capture` to capture packets :
+
+![](img/tools/wireshark/wireshark-capture-20170518.png)
+
+### Via Wireshark GUI
 
 To capture / log traffic with this application, you will have to select the correct adapter and enter a filter :
 
@@ -30,7 +49,7 @@ Then click on your adapter to start the capture. When the capture is done, do no
 ## Parsing
 
 WindowsSpyBlocker can be used to parse events and generate CSV files.<br />
-A lite version of Wireshark to parse events is used through the WindowsSpyBlocker executable (see [wireshark.go](https://github.com/crazy-max/WindowsSpyBlocker/blob/master/app/cmds/dev/wireshark/wireshark.go#L45-L51) for more info).<br />
+A lite version of Wireshark to parse events is used through the WindowsSpyBlocker executable (see [wireshark.go](https://github.com/crazy-max/WindowsSpyBlocker/blob/master/app/cmds/dev/wireshark/wireshark.go#L63-L75) for more info).<br />
 Before executing the script, do not forget to edit the `app.conf` file.
 
 * **wireshark**
