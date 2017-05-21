@@ -11,6 +11,8 @@
 * [[Proxifier|devProxifier]]
 * [[Sysmon|devSysmon]]
 * [[Wireshark|devWireshark]]
+* [[Diff|devDiff]]
+* [[Merge|devMerge]]
 
 ### Misc
 
