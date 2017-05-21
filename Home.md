@@ -10,7 +10,7 @@ It allows to apply the rules to the Windows firewall, to modify the NCSI and als
 
 ### Dev
 
-This section mainly concerns developers or curious people who would like to contribute to WindowsSpyBlocker. Several applications are used by WindowsSpyBlocker. You can used them to generate and capture traffic.
+This section mainly concerns developers or curious people who would like to contribute to WindowsSpyBlocker. Several applications are used by WindowsSpyBlocker. You can use them to generate and capture traffic.
 
 * [[QEMU|devQemu]]
 * [[Proxifier|devProxifier]]
