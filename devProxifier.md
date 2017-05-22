@@ -1,5 +1,7 @@
 # Proxifier
 
+[[test|src/app/telemetry/test]]
+
 ## About
 
 **Proxifier** is an advanced proxy client.
