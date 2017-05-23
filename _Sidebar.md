@@ -1,6 +1,6 @@
-### [[Home]]
+## [[Home]]
 
-### App
+## App
 
 #### Telemetry
 
@@ -16,7 +16,7 @@
 * [[Diff|appDevDiff]]
 * [[Merge|appDevMerge]]
 
-### Data
+## Data
 
 * **[[Firewall|dataFirewall]]**
 * **[[Hosts|dataHosts]]**
@@ -24,7 +24,7 @@
 * [[OpenWrt|dataOpenWrt]]
 * [[Proxifier|dataProxifier]]
 
-### Misc
+## Misc
 
 * [[FAQ|miscFAQ]]
 * [[Telemetry|miscTelemetry]]
