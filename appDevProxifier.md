@@ -1,18 +1,10 @@
-# Proxifier
-
-[[test|src/app/telemetry/test]]
+# App - Dev : Proxifier
 
 ## About
 
 **Proxifier** is an advanced proxy client.
 
 * https://www.proxifier.com/
-
-## Apply WindowsSpyBlocker Rules
-
-Copy the content of the proxifier files in `data/proxifier` in a blocked rule :
-
-![](img/tools/proxifier/proxifier-apply-20160516.png)
 
 ## Capture
 

@@ -1,4 +1,4 @@
-# Firewall
+# App - Telemetry : Firewall
 
 The WindowsSpyBlocker executable provides a tool to apply or remove network rules from your firewall : 
 

@@ -1,21 +1,30 @@
-### General
+### [[Home]]
 
-#### Main
+### App
 
-* [[Firewall]]
-* [[NCSI]]
+#### Telemetry
+
+* [[Firewall|appTelemetryFirewall]]
+* [[NCSI|appTelemetryNCSI]]
 
 #### Dev
 
-* [[QEMU|devQemu]]
-* [[Proxifier|devProxifier]]
-* [[Sysmon|devSysmon]]
-* [[Wireshark|devWireshark]]
-* [[Diff|devDiff]]
-* [[Merge|devMerge]]
+* [[QEMU|appDevQemu]]
+* [[Proxifier|appDevProxifier]]
+* [[Sysmon|appDevSysmon]]
+* [[Wireshark|appDevWireshark]]
+* [[Diff|appDevDiff]]
+* [[Merge|appDevMerge]]
+
+## Data
+
+* **[[Firewall|dataFirewall]]**
+* **[[Hosts|dataHosts]]**
+* [[DNSCrypt|dataDNSCrypt]]
+* [[OpenWrt|dataOpenWrt]]
+* [[Proxifier|dataProxifier]]
 
 ### Misc
 
-* [[FAQ]]
-* [[Telemetry]]
-* [[Hosts]]
+* [[FAQ|miscFAQ]]
+* [[Telemetry|miscTelemetry]]

@@ -1,3 +1,5 @@
+# Telemetry info
+
 Useful links about telemetry data collection :
 
 * [[Windows 10, version 1703 basic level Windows diagnostic events and fields|docWindows10Version1703TelemetryBasic]]

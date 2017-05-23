@@ -1,26 +1,33 @@
-## General
+## App
 
 WindowsSpyBlocker is delivered in a single executable that embeds the data located in the `data` directory of the repository.
 It allows to apply the rules to the Windows firewall, to modify the NCSI and also to help contribute to the project!
 
-### Main
+### Telemetry
 
-* [[Firewall]]
-* [[NCSI]]
+* [[Firewall|appTelemetryFirewall]]
+* [[NCSI|appTelemetryNCSI]]
 
 ### Dev
 
 This section mainly concerns developers or curious people who would like to contribute to WindowsSpyBlocker. Several applications are used by WindowsSpyBlocker. You can use them to generate and capture traffic.
 
-* [[QEMU|devQemu]]
-* [[Proxifier|devProxifier]]
-* [[Sysmon|devSysmon]]
-* [[Wireshark|devWireshark]]
-* [[Diff|devDiff]]
-* [[Merge|devMerge]]
+* [[QEMU|appDevQemu]]
+* [[Proxifier|appDevProxifier]]
+* [[Sysmon|appDevSysmon]]
+* [[Wireshark|appDevWireshark]]
+* [[Diff|appDevDiff]]
+* [[Merge|appDevMerge]]
+
+## Data
+
+* **[[Firewall|dataFirewall]]**
+* **[[Hosts|dataHosts]]**
+* [[DNSCrypt|dataDNSCrypt]]
+* [[OpenWrt|dataOpenWrt]]
+* [[Proxifier|dataProxifier]]
 
 ## Misc
 
-* [[FAQ]]
-* [[Telemetry]]
-* [[Hosts]]
+* [[FAQ|miscFAQ]]
+* [[Telemetry|miscTelemetry]]

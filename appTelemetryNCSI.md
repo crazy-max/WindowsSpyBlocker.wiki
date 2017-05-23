@@ -1,4 +1,4 @@
-# NCSI
+# App - Telemetry : NCSI
 
 Windows check a Microsoft site for connectivity, using the Network Connectivity Status Indicator site. NCSI performs a DNS lookup on `www.msftncsi.com` and sends a DNS lookup request for `dns.msftncsi.com`.
 
