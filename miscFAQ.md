@@ -29,6 +29,12 @@ If you've got this message when you want to process a Windows Update, there's ma
 * Otherwise remove WindowsSpyBlocker hosts and check again. If it works [post an issue](https://github.com/crazy-max/WindowsSpyBlocker/issues/new).
 * Otherwise there is a problem with your ISP !
 
+But several tools are available to update offline :
+* [WSUS Offline Update](http://www.wsusoffline.net/) : Using "WSUS Offline Update" (formerly known as "ct offline update" or "DIY Service Pack"), you can update any computer running Microsoft Windows safely, quickly and without an Internet connection.
+* [AutoPatcher](http://www.autopatcher.com/) : Combines the advantage of both Windows Update (presentation and description of updates and automated installation), and the special administrative updates (portability and installation without the need of an Internet connection).
+* [Portable Update](http://www.portableupdate.com/) : Updating a Microsoft Windows computer in a completely disconnected environment.
+* [WHDownloader](http://forums.mydigitallife.info/threads/66243-WHDownloader-Download) : Formerly called the Windows Hotfix Downloader, is a lightweight and easy to use downloader used for finding and applying the latest Microsoft Windows updates.
+
 ### What is NCSI ?
 
 The NCSI is used within the Network Awareness API and shows the Internet connectivity with the Network Connection Status Icon in the system tray. This mechanism can be configured by registry keys of the "Network Location Awareness" service.
