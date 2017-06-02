@@ -13,6 +13,7 @@
 * [[Proxifier|appDevProxifier]]
 * [[Sysmon|appDevSysmon]]
 * [[Wireshark|appDevWireshark]]
+* [[Firewall|appDevFirewall]]
 * [[Diff|appDevDiff]]
 * [[Merge|appDevMerge]]
 
