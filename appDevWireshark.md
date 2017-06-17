@@ -2,7 +2,7 @@
 
 ## About
 
-**Wireshark** is the well known network protocol analyzer.
+**Wireshark** is the well known network protocol analyzer. [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) is required to capture and list network devices.
 
 * https://www.wireshark.org/
 
