@@ -28,7 +28,7 @@ This section mainly concerns developers or curious people who would like to cont
 * [[OpenWrt|dataOpenWrt]]
 * [[P2P|dataP2P]]
 * [[Proxifier|dataProxifier]]
-* [[Simplewall|dataSimplewall]]
+* [[simplewall|dataSimplewall]]
 
 ## Misc
 

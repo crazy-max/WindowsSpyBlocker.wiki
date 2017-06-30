@@ -25,7 +25,7 @@
 * [[OpenWrt|dataOpenWrt]]
 * [[P2P|dataP2P]]
 * [[Proxifier|dataProxifier]]
-* [[Simplewall|dataSimplewall]]
+* [[simplewall|dataSimplewall]]
 
 ## Misc
 
