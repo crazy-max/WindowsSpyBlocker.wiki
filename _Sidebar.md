@@ -23,7 +23,9 @@
 * **[[Hosts|dataHosts]]**
 * [[DNSCrypt|dataDNSCrypt]]
 * [[OpenWrt|dataOpenWrt]]
+* [[P2P|dataP2P]]
 * [[Proxifier|dataProxifier]]
+* [[Simplewall|dataSimplewall]]
 
 ## Misc
 

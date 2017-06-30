@@ -26,7 +26,9 @@ This section mainly concerns developers or curious people who would like to cont
 * **[[Hosts|dataHosts]]**
 * [[DNSCrypt|dataDNSCrypt]]
 * [[OpenWrt|dataOpenWrt]]
+* [[P2P|dataP2P]]
 * [[Proxifier|dataProxifier]]
+* [[Simplewall|dataSimplewall]]
 
 ## Misc
 
