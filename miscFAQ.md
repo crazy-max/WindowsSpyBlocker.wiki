@@ -4,6 +4,7 @@
 - [No Internet access on my network card](#no-internet-access-on-my-network-card)
 - [Couldn't connect to the update service](#couldnt-connect-to-the-update-service)
 - [What is NCSI ?](#what-is-ncsi-)
+- [ntivirus complains about WindowsSpyBlocker](#antivirus-complains-about-windowsspyblocker)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -38,6 +39,7 @@ But several tools are available to update offline :
 ### What is NCSI ?
 
 The NCSI is used within the Network Awareness API and shows the Internet connectivity with the Network Connection Status Icon in the system tray. This mechanism can be configured by registry keys of the "Network Location Awareness" service.
+
 The internet connectivity is determined by four steps :
 
 ![](img/faq/ncsi-graph-20160527.png)
@@ -45,3 +47,13 @@ The internet connectivity is determined by four steps :
 In the first step, an IPv4 HTTP request is compared to a known string stored in the registry. If the request returns the expected characters, the Internet connection is considered to be available. If the request fails, the same mechanism is used with an IPv6 URL. If both fail, the third step tries to resolve an IPv4 DNS name and, if this fails again, an IPv6 DNS resolution is used. If all four steps fail, then the Internet connection is considered to be not available.<br />
 
 Credit : http://www.codeproject.com/Tips/1077317/Test-for-Internet-Connectivity-the-Windows-Way
+
+### Antivirus complains about WindowsSpyBlocker
+
+Releases of WSB are scanned by [VirusTotal](https://www.virustotal.com) and a link is provided in the description.
+
+Every detections found by VirusTotal scan are generic. Most likely based on a heuristic detection. Heuristics are more prone to false-positive detections.
+
+This [happens quite often](https://github.com/golang/go/issues?utf8=%E2%9C%93&q=is%3Aissue%20antivirus) with programs written in [Golang](https://golang.org/). The best you can do is to [report this](https://github.com/crazy-max/WindowsSpyBlocker/issues/82#issuecomment-337611345) to your Antivirus software vendor.
+
+But if the detection is legitimate, you can still [post an issue](https://github.com/crazy-max/WindowsSpyBlocker/issues/new).
