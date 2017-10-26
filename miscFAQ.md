@@ -4,7 +4,7 @@
 - [No Internet access on my network card](#no-internet-access-on-my-network-card)
 - [Couldn't connect to the update service](#couldnt-connect-to-the-update-service)
 - [What is NCSI ?](#what-is-ncsi-)
-- [ntivirus complains about WindowsSpyBlocker](#antivirus-complains-about-windowsspyblocker)
+- [Antivirus complains about WindowsSpyBlocker](#antivirus-complains-about-windowsspyblocker)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
