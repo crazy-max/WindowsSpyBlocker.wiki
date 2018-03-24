@@ -2,9 +2,11 @@
 
 Useful links about telemetry data collection :
 
-* [[Windows 10, version 1703 basic level Windows diagnostic events and fields|docWindows10Version1703TelemetryBasic]]
-* [[Windows 10, version 1703 Diagnostic Data|docWindows10Version1703TelemetryFull]]
-* [Windows 10 Full and Basic Telemetry Data collection information](https://www.ghacks.net/2017/04/06/windows-10-full-and-basic-telemetry-data-collection-information/)
+* [Windows 10, version 1709 manage connection endpoints](https://docs.microsoft.com/en-us/windows/configuration/manage-windows-endpoints-version-1709)
+* [Windows 10, version 1709 basic level Windows diagnostic events and fields](https://docs.microsoft.com/en-us/windows/configuration/basic-level-windows-diagnostic-events-and-fields)
+* [Windows 10, version 1709 enhanced telemetry events and fields used by Windows Analytics](https://docs.microsoft.com/en-us/windows/configuration/enhanced-diagnostic-data-windows-analytics-events-and-fields)
+* [Windows 10, version 1703 basic level Windows diagnostic events and fields](https://docs.microsoft.com/en-us/windows/configuration/basic-level-windows-diagnostic-events-and-fields-1703)
+* [Windows 10, version 1703 diagnostic data for the Full telemetry level](https://docs.microsoft.com/en-us/windows/configuration/windows-diagnostic-data-1703)
 * [Configure Windows telemetry in your organization](https://technet.microsoft.com/itpro/windows/manage/configure-windows-telemetry-in-your-organization)
 * [UseTerms Retail Windows 10 English](https://www.microsoft.com/en-us/Useterms/Retail/Windows/10/UseTerms_Retail_Windows_10_English.htm)
 * [Microsoft Privacy Statement](https://privacy.microsoft.com/en-us/privacystatement)
