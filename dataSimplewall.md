@@ -6,6 +6,6 @@ This application is basically a firewall using by default the spy rules of Windo
 
 You can integrate data specifically generated for simplewall from `data/simplewall` by copying the `blocklist.xml` file to the simplewall root folder.
 
-Here is an example with the `blocklist.xml` from `data/simplewall/win10/spy/blocklist.xml` :
+Here is an example with the `blocklist.xml` from `data/simplewall/spy/blocklist.xml` :
 
 ![](img/tools/simplewall/simplewall-win10-spy-20170630.png)

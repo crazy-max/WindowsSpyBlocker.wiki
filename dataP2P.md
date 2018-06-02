@@ -4,6 +4,6 @@ The [P2P data format](https://en.wikipedia.org/wiki/PeerGuardian#P2P_plaintext_f
 
 You can integrate data specifically generated in the P2P format by copying the content of a `.txt` file located in `data/p2p`.
 
-Here is an example with PeerBlock and the data from `data/p2p/win10/spy.txt` :
+Here is an example with PeerBlock and the data from `data/p2p/spy.txt` :
 
 ![](img/tools/p2p/p2p-win10-spy-20170630.png)
