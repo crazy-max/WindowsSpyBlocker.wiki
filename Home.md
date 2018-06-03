@@ -16,7 +16,7 @@ This section mainly concerns developers or curious people who would like to cont
 * [[Proxifier|appDevProxifier]]
 * [[Sysmon|appDevSysmon]]
 * [[Wireshark|appDevWireshark]]
-* [[Firewall|appDevFirewall]]
+* [[Test|appDevTest]]
 * [[Diff|appDevDiff]]
 * [[Merge|appDevMerge]]
 * [[Extract data|appExtractData]]
