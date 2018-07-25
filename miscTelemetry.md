@@ -2,6 +2,9 @@
 
 Useful links about telemetry data collection :
 
+* [Windows 10, version 1803, connection endpoints for non-Enterprise editions](https://docs.microsoft.com/en-us/windows/privacy/windows-endpoints-1803-non-enterprise-editions)
+* [Windows 10, version 1709, connection endpoints for non-Enterprise editions](https://docs.microsoft.com/en-us/windows/privacy/windows-endpoints-1709-non-enterprise-editions)
+* [Windows 10, version 1709 manage connection endpoints](https://docs.microsoft.com/en-us/windows/configuration/manage-windows-endpoints-version-1709)
 * [Windows 10, version 1709 manage connection endpoints](https://docs.microsoft.com/en-us/windows/configuration/manage-windows-endpoints-version-1709)
 * [Windows 10, version 1709 basic level Windows diagnostic events and fields](https://docs.microsoft.com/en-us/windows/configuration/basic-level-windows-diagnostic-events-and-fields)
 * [Windows 10, version 1709 enhanced telemetry events and fields used by Windows Analytics](https://docs.microsoft.com/en-us/windows/configuration/enhanced-diagnostic-data-windows-analytics-events-and-fields)
