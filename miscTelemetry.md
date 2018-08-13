@@ -2,6 +2,7 @@
 
 Useful links about telemetry data collection :
 
+* [MSWin10 GDPR Compliance.pdf](MSWin10 GDPR Compliance.pdf)
 * [Windows 10, version 1803, connection endpoints for non-Enterprise editions](https://docs.microsoft.com/en-us/windows/privacy/windows-endpoints-1803-non-enterprise-editions)
 * [Windows 10, version 1709, connection endpoints for non-Enterprise editions](https://docs.microsoft.com/en-us/windows/privacy/windows-endpoints-1709-non-enterprise-editions)
 * [Windows 10, version 1709, manage connection endpoints](https://docs.microsoft.com/en-us/windows/configuration/manage-windows-endpoints-version-1709)
