@@ -14,7 +14,7 @@
 
 Windows check a Microsoft site for connectivity, using the Network Connectivity Status Indicator site.
 
-* NCSI performs a DNS lookup on `www.msftncsi.com`, then requests `http://www.msftncsi.com/ncsi.txt`. This file is a plain-text file and contains only the text Microsoft NCSI.
+* NCSI performs a DNS lookup on `www.msftconnecttest.com`, then requests `http://www.msftconnecttest.com/connecttest.txt`. This file is a plain-text file and contains only the text `Microsoft Connect Test`.
 * NCSI sends a DNS lookup request for `dns.msftncsi.com`. This DNS address should resolve to `131.107.255.255`. If the address does not match, then it is assumed that the internet connection is not functioning correctly.
 
 If you want to implement your own NCSI, [check this link](http://blog.superuser.com/2011/05/16/windows-7-network-awareness/).<br />
